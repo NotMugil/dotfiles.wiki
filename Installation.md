@@ -83,12 +83,16 @@ Now the install script can be executed in different modes,
               <td>starship</td>
               <td>Custom prompts for zsh</td>
             </tr>
+            <tr>
+              <td>fastfetch</td>
+              <td>Fetch tool</td>
+            </tr>
           </tbody>
         </table>
       </td>
     </tr>
     <tr>
-      <td>Other Type 1</td>
+      <td>Services</td>
       <td>
         <table>
           <thead>
@@ -99,20 +103,28 @@ Now the install script can be executed in different modes,
           </thead>
           <tbody>
             <tr>
-              <td>zsh</td>
-              <td>Shell</td>
+              <td>brightnessctl</td>
+              <td></td>
             </tr>
             <tr>
-              <td>eza</td>
-              <td>Alternative to ls</td>
+              <td>powerprofilesctl</td>
+              <td></td>
             </tr>
             <tr>
-              <td>oh-my-zsh</td>
-              <td>Plugin manager for zsh</td>
+              <td>playerctl</td>
+              <td></td>
             </tr>
             <tr>
-              <td>starship</td>
-              <td>Custom prompts for zsh</td>
+              <td>bluez</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>bluez-utils</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>pipewire</td>
+              <td></td>
             </tr>
           </tbody>
         </table>
