@@ -92,7 +92,7 @@ Now the install script can be executed in different modes,
       </td>
     </tr>
     <tr>
-      <td>Services</td>
+      <td>Applications</td>
       <td>
         <table>
           <thead>
@@ -103,35 +103,179 @@ Now the install script can be executed in different modes,
           </thead>
           <tbody>
             <tr>
-              <td>brightnessctl</td>
-              <td></td>
+              <td>kitty</td>
+              <td>Terminal emulator</td>
             </tr>
             <tr>
-              <td>powerprofilesctl</td>
-              <td></td>
+              <td>nano</td>
+              <td>Text editor</td>
+            </tr>
+            <tr>
+              <td>rofi-wayland</td>
+              <td>Application launcher</td>
+            </tr>
+            <tr>
+              <td>swaync</td>
+              <td>Notification daemon</td>
+            </tr>
+            <tr>
+              <td>waybar</td>
+              <td>Status bar for Wayland</td>
             </tr>
             <tr>
               <td>playerctl</td>
-              <td></td>
+              <td>Media player control</td>
+            </tr>
+            <tr>
+              <td>mpv</td>
+              <td>Media player</td>
+            </tr>
+            <tr>
+              <td>grim</td>
+              <td>Screenshot utility</td>
+            </tr>
+            <tr>
+              <td>slurp</td>
+              <td>Selection tool for screenshots</td>
+            </tr>
+            <tr>
+              <td>cliphist</td>
+              <td>Clipboard manager</td>
+            </tr>
+            <tr>
+              <td>wl-clipboard</td>
+              <td>Clipboard utilities for Wayland</td>
+            </tr>
+            <tr>
+              <td>pavucontrol</td>
+              <td>PulseAudio volume control</td>
+            </tr>
+            <tr>
+              <td>hyprlock</td>
+              <td>Screen locker</td>
+            </tr>
+            <tr>
+              <td>nwg-look</td>
+              <td>Theme and icon manager for Wayland</td>
+            </tr>
+            <tr>
+              <td>blueman</td>
+              <td>Bluetooth manager</td>
             </tr>
             <tr>
               <td>bluez</td>
-              <td></td>
+              <td>Bluetooth protocol stack</td>
             </tr>
             <tr>
               <td>bluez-utils</td>
-              <td></td>
+              <td>Bluetooth utilities</td>
             </tr>
             <tr>
-              <td>pipewire</td>
-              <td></td>
+              <td>dictd</td>
+              <td>Dictionary server</td>
+            </tr>
+            <tr>
+              <td>pamixer</td>
+              <td>PulseAudio mixer</td>
+            </tr>
+            <tr>
+              <td>brightnessctl</td>
+              <td>Brightness control</td>
+            </tr>
+            <tr>
+              <td>thunar</td>
+              <td>File manager</td>
+            </tr>
+            <tr>
+              <td>ranger</td>
+              <td>Console file manager</td>
+            </tr>
+            <tr>
+              <td>python-ranger-fm</td>
+              <td>Python bindings for Ranger</td>
+            </tr>
+            <tr>
+              <td>python-pillow</td>
+              <td>Python Imaging Library</td>
+            </tr>
+            <tr>
+              <td>imv</td>
+              <td>Image viewer</td>
+            </tr>
+            <tr>
+              <td>tumbler</td>
+              <td>Thumbnail generator</td>
+            </tr>
+            <tr>
+              <td>totem</td>
+              <td>Video player</td>
+            </tr>
+            <tr>
+              <td>evince</td>
+              <td>Document viewer</td>
+            </tr>
+            <tr>
+              <td>ffmpegthumbnailer</td>
+              <td>Thumbnail generator for video files</td>
+            </tr>
+            <tr>
+              <td>btop</td>
+              <td>System monitor</td>
+            </tr>
+            <tr>
+              <td>nvtop</td>
+              <td>GPU monitoring</td>
+            </tr>
+            <tr>
+              <td>fastfetch</td>
+              <td>System information tool</td>
+            </tr>
+            <tr>
+              <td>neovim</td>
+              <td>Text editor</td>
+            </tr>
+            <tr>
+              <td>nm-connection-editor</td>
+              <td>Network manager editor</td>
+            </tr>
+            <tr>
+              <td>xdg-desktop-portal-hyprland</td>
+              <td>Desktop portal for Hyprland</td>
+            </tr>
+            <tr>
+              <td>unzip</td>
+              <td>Archive extraction tool</td>
+            </tr>
+            <tr>
+              <td>cava</td>
+              <td>Audio visualizer</td>
+            </tr>
+            <tr>
+              <td>hyprpicker</td>
+              <td>Color picker for Wayland</td>
+            </tr>
+            <tr>
+              <td>wl-clip-persist-git<sup>aur</sup></td>
+              <td>Clipboard history manager</td>
+            </tr>
+            <tr>
+              <td>wlogout<sup>aur</sup></td>
+              <td>Wayland logout utility</td>
+            </tr>
+            <tr>
+              <td>jamesdsp<sup>aur</sup></td>
+              <td>DSP effects for audio</td>
+            </tr>
+            <tr>
+              <td>anyrun<sup>aur</sup></td>
+              <td>Security analysis tool</td>
             </tr>
           </tbody>
         </table>
       </td>
     </tr>
     <tr>
-      <td>Other Type 2</td>
+      <td>Fonts</td>
       <td>
         <table>
           <thead>
@@ -142,27 +286,31 @@ Now the install script can be executed in different modes,
           </thead>
           <tbody>
             <tr>
-              <td>zsh</td>
-              <td>Shell</td>
+              <td>ttf-nerd-fonts-symbols</td>
+              <td>Nerd Fonts Symbols</td>
             </tr>
             <tr>
-              <td>eza</td>
-              <td>Alternative to ls</td>
+              <td>ttf-nerd-fonts-symbols-mono</td>
+              <td>Nerd Fonts Symbols (Monospace)</td>
             </tr>
             <tr>
-              <td>oh-my-zsh</td>
-              <td>Plugin manager for zsh</td>
+              <td>ttf-space-mono-nerd</td>
+              <td>Space Mono Nerd Font</td>
             </tr>
             <tr>
-              <td>starship</td>
-              <td>Custom prompts for zsh</td>
+              <td>noto-fonts-cjk</td>
+              <td>Noto Fonts for CJK Characters</td>
+            </tr>
+            <tr>
+              <td>noto-fonts-emoji</td>
+              <td>Noto Fonts for Emojis</td>
             </tr>
           </tbody>
         </table>
       </td>
     </tr>
     <tr>
-      <td>Other Type 3</td>
+      <td>System Utilities</td>
       <td>
         <table>
           <thead>
@@ -173,20 +321,43 @@ Now the install script can be executed in different modes,
           </thead>
           <tbody>
             <tr>
-              <td>zsh</td>
-              <td>Shell</td>
+              <td>pacman-contrib</td>
+              <td>Pacman utilities</td>
             </tr>
             <tr>
-              <td>eza</td>
-              <td>Alternative to ls</td>
+              <td>python-pillow</td>
+              <td>Python Imaging Library</td>
             </tr>
             <tr>
-              <td>oh-my-zsh</td>
-              <td>Plugin manager for zsh</td>
+              <td>xdg-desktop-portal-hyprland</td>
+              <td>Desktop portal for Hyprland</td>
             </tr>
             <tr>
-              <td>starship</td>
-              <td>Custom prompts for zsh</td>
+              <td>swww</td>
+              <td>Simple Wayland wallpaper setter</td>
+            </tr>
+            <tr>
+              <td>hypridle</td>
+              <td>Idle detection for Hyprland</td>
+            </tr>
+          </tbody>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td>Themes and Icon Packs</td>
+      <td>
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Usage</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>catppuccin-gtk-theme-mocha</td>
+              <td>GTK theme</td>
             </tr>
           </tbody>
         </table>
