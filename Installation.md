@@ -3,7 +3,7 @@
 
 ## Installation script 
 
-### Download the installation script
+<h4>Download the installation script</h4>
 1. Install Using curl
 
 To directly fetch and execute the installation script using `curl`, run the following command in your terminal:
@@ -20,7 +20,7 @@ To directly fetch and execute the installation script using wget, run the follow
 sh -c "$(wget -O - https://raw.githubusercontent.com/NotMugil/dotfiles/main/installer.sh)"
 ```
 
-### Running the installation script
+<h4>Running the installation script</h4>
   > [!CAUTION]
   > Do not run the script as sudo or root user
 
@@ -29,7 +29,6 @@ Make sure the `installer.sh` script is executable and run it:
 chmod +x installer.sh
 ./installer.sh
 ```
-
 
 ## Manual Installation
   > [!NOTE]
