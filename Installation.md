@@ -8,6 +8,7 @@ curl -O install.sh https://raw.githubusercontent.com/NotMugil/dotfiles/main/inst
 ```shell
 wget install.sh https://raw.githubusercontent.com/NotMugil/dotfiles/main/install.sh
 ```
+<br>
 
 Once you have downloaded the installation script and set execution permission, you can execute it with the following command: 
 
@@ -22,6 +23,162 @@ chmod +x install.sh
 
 <br>
 
-<br><br>
+Now the install script can be executed in different modes,
 
+- for full installation of hyprland with configs
+```shell
+./install.sh
+```
 
+- for base installation without configs
+```shell
+./install.sh -b
+```
+
+- for just restoring config files
+```shell
+./install.sh -c
+```
+
+- for enabling system services (will be done in both full installation and base installation)
+```shell
+./install.sh -s
+```
+
+<br>
+
+## Packages list
+<table>
+  <thead>
+    <tr>
+      <th>Type</th>
+      <th>Packages</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Shell</td>
+      <td>
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Usage</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>zsh</td>
+              <td>Shell</td>
+            </tr>
+            <tr>
+              <td>eza</td>
+              <td>Alternative to ls</td>
+            </tr>
+            <tr>
+              <td>oh-my-zsh</td>
+              <td>Plugin manager for zsh</td>
+            </tr>
+            <tr>
+              <td>starship</td>
+              <td>Custom prompts for zsh</td>
+            </tr>
+          </tbody>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td>Other Type 1</td>
+      <td>
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Usage</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>zsh</td>
+              <td>Shell</td>
+            </tr>
+            <tr>
+              <td>eza</td>
+              <td>Alternative to ls</td>
+            </tr>
+            <tr>
+              <td>oh-my-zsh</td>
+              <td>Plugin manager for zsh</td>
+            </tr>
+            <tr>
+              <td>starship</td>
+              <td>Custom prompts for zsh</td>
+            </tr>
+          </tbody>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td>Other Type 2</td>
+      <td>
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Usage</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>zsh</td>
+              <td>Shell</td>
+            </tr>
+            <tr>
+              <td>eza</td>
+              <td>Alternative to ls</td>
+            </tr>
+            <tr>
+              <td>oh-my-zsh</td>
+              <td>Plugin manager for zsh</td>
+            </tr>
+            <tr>
+              <td>starship</td>
+              <td>Custom prompts for zsh</td>
+            </tr>
+          </tbody>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td>Other Type 3</td>
+      <td>
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Usage</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>zsh</td>
+              <td>Shell</td>
+            </tr>
+            <tr>
+              <td>eza</td>
+              <td>Alternative to ls</td>
+            </tr>
+            <tr>
+              <td>oh-my-zsh</td>
+              <td>Plugin manager for zsh</td>
+            </tr>
+            <tr>
+              <td>starship</td>
+              <td>Custom prompts for zsh</td>
+            </tr>
+          </tbody>
+        </table>
+      </td>
+    </tr>
+  </tbody>
+</table>
