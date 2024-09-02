@@ -44,6 +44,44 @@ Now the install script can be executed in different modes,
 ```shell
 ./install.sh -s
 ```
+### Manual Installation Guide
+
+> **Warning:**  
+This guide is for installing my dotfiles on Arch Linux and Arch-based distributions. For other systems, install the equivalent packages using your OS's package manager.
+
+1. **Install Hyprland (git version):**
+   ```bash
+   yay -Sy hyprland-git
+   ```
+
+2. **Install Required Dependencies:**
+   ```bash
+   pacman -S kitty nano git rofi-wayland swaync swaync waybar playerctl mpv grim slurp \
+   cliphist wl-clipboard pavucontrol hyprlock nwg-look blueman bluez bluez-utils \
+   dictd pamixer brightnessctl thunar ranger python-ranger-fm python-pillow imv \
+   tumbler webp-pixbuf-loader totem evince ffmpegthumbnailer pacman-contrib btop \
+   nvtop fastfetch neovim nm-connection-editor xdg-desktop-portal-hyprland zsh \
+   unzip zsh swww hypridle 
+   ```
+
+   ```bash
+   yay -Sy cava hyprpicker wl-clip-persist-git wlogout jamesdsp anyrun  \
+   catppuccin-gtk-theme-mocha nerd-fonts-sf-mono 
+   ```
+
+   ```bash
+   pacman -S ttf-nerd-fonts-symbols ttf-nerd-fonts-symbols-mono ttf-space-mono-nerd \
+   noto-fonts-cjk noto-fonts-emoji
+   ```
+
+3. **Install Dotfiles:**
+   ```bash
+   git clone --depth=1 https://github.com/NotMugil/dotfiles.git && cd dotfiles
+   cp -r .config/* ~/.config/
+   cp -r .zshenv ~/
+   ```
+
+Congratulations! Your configurations are now installed! 🎉
 
 <br>
 
