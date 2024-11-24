@@ -1,85 +1,39 @@
-_List the packages that are needed to be installed_
+### 📦 System Packages
+```bash
+pacman -S hyprland hyprlock hyprpicker hypridle kitty waybar rofi-wayland sddm swww zsh brightnessctl playerctl \
+ neovim nano dunst grim slurp imv mpv mpd firefox git nano cliphist wl-clip-persist wl-clipboard polit-kde-agent \ 
+ gnome-keyring ufw 
 
-#### **System Packages**
-- `base`
-- `base-devel`
-- `linux`
-- `linux-firmware`
-- `intel-ucode`
-- `efibootmgr`
-- `grub`
-- `btrfs-progs`
-- `meson`
+# AUR packages
+yay -S aylurs-gtk-shell-git wlogout 
+```
 
-#### **Desktop Environment / Window Manager**
-- `hyprland`
-- `hyprlock`
-- `kitty`
-- `waybar`
-- `rofi-wayland`
-- `sddm`
-- `nwg-look`
-- `swww`
-  
-#### **File Management**
-- `thunar`
-- `catfish`
-- `ranger`
-- `cliphist`
-- `eza`
-- `thunar-archive-plugin`
-- `thunar-media-tags-plugin`
-- `thunar-shares-plugin`
-- `thunar-volman`
+### 🫐 Networking & Bluetooth
+```bash
+pacman -S bluez bluez-utils blueman network-manager-applet
 
-#### **Audio & Multimedia**
-- `pipewire`
-- `pipewire-alsa`
-- `pipewire-jack`
-- `pipewire-pulse`
-- `pavucontrol`
-- `libpulse`
-- `mpv`
-- `ffmpegthumbnailer`
-- `grim`
-- `slurp`
-- `tumbler`
+# After installing enable system service
+systemctl enable bluetooth.service
+```
 
-#### **Networking**
-- `networkmanager`
-- `blueman`
-- `bluez`
-- `bluez-utils`
-  
-#### **Fonts**
-- `noto-fonts-cjk`
-- `noto-fonts-emoji`
-- `ttf-jetbrains-mono-nerd`
-- `ttf-nerd-fonts-symbols`
-- `ttf-nerd-fonts-symbols-mono`
-- `ttf-space-mono-nerd`
+### 📁 File Management
+```bash
+pacman -S thunar gvfs catfish eza tumbler ffmpegthumbnailer zip unzip udisks2 ifuse file-roller
 
-#### **Text Editors & Development**
-- `neovim`
-- `git`
-- `npm`
-- `zsh`
-- `yay`
-- `yay-debug`
-  
-#### **Utilities**
-- `firefox`
-- `nano`
-- `unzip`
-- `zip`
-- `xdg-user-dirs`
-- `zram-generator`
-- `zathura`
-- `zed`
-- `catppuccin-gtk-theme-mocha`
-  
-#### **Security / Privacy**
-- `wl-clip-persist`
-  
-#### **System Monitoring & Management**
-- `blueman`
+# optional thunar plugins
+pacman -S thunar-archive-plugin thunar-media-tags-plugin thunar-shares-plugin thunar-volman
+```
+
+### 🈂️ Fonts
+```bash
+pacman -S noto-fonts-cjk noto-fonts-emoji ttf-jetbrains-mono-nerd ttf-nerd-fonts-symbols ttf-nerd-fonts-symbols-mono ttf-space-mono-nerd
+```
+
+### 🚛 Additional Packages
+```bash
+# GUI
+pacman -S nwg-look pavucontrol evince qbittorrent timeshift visual-studio-code-bin 
+
+# TUI 
+pacman -S nmtui ranger neofetch zathura zathura-cb zathura-pdf-mupdf btop htop nvtop fd ripgrep tree gparted 
+```
