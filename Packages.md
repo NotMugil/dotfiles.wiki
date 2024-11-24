@@ -1,8 +1,8 @@
 ### 📦 System Packages
 ```bash
-pacman -S hyprland hyprlock hyprpicker hypridle kitty waybar rofi-wayland sddm swww zsh \ 
+pacman -S hyprland hyprlock hyprpicker hypridle kitty waybar rofi-wayland sddm swww zsh ufw \ 
  brightnessctl playerctl neovim nano dunst grim slurp imv mpv mpd firefox git nano cliphist \
- wl-clip-persist wl-clipboard polkit-kde-agent gnome-keyring ufw 
+ wl-clip-persist wl-clipboard polkit-kde-agent gnome-keyring  
 
 # AUR packages
 yay -S aylurs-gtk-shell-git wlogout 
