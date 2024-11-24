@@ -18,8 +18,7 @@ systemctl enable bluetooth.service
 
 ### 📁 File Management
 ```bash
-pacman -S thunar gvfs catfish eza tumbler ffmpegthumbnailer zip unzip udisks2 \
- ifuse file-roller
+pacman -S thunar gvfs catfish eza tumbler ffmpegthumbnailer zip unzip udisks2 ifuse file-roller
 
 # optional thunar plugins
 pacman -S thunar-archive-plugin thunar-media-tags-plugin thunar-shares-plugin thunar-volman
