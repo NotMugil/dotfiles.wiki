@@ -1,7 +1,7 @@
 ### 📦 System Packages
 ```bash
 pacman -S hyprland hyprlock hyprpicker hypridle kitty waybar rofi-wayland sddm swww zsh brightnessctl playerctl \
- neovim nano dunst grim slurp imv mpv mpd firefox git nano cliphist wl-clip-persist wl-clipboard polit-kde-agent \ 
+ neovim nano dunst grim slurp imv mpv mpd firefox git nano cliphist wl-clip-persist wl-clipboard polkit-kde-agent \ 
  gnome-keyring ufw 
 
 # AUR packages
@@ -32,7 +32,7 @@ pacman -S noto-fonts-cjk noto-fonts-emoji ttf-jetbrains-mono-nerd ttf-nerd-fonts
 ### 🚛 Additional Packages
 ```bash
 # GUI
-pacman -S nwg-look pavucontrol evince qbittorrent timeshift visual-studio-code-bin 
+pacman -S nwg-look pavucontrol evince qbittorrent timeshift
 
 # TUI 
 pacman -S ranger neofetch zathura zathura-cb zathura-pdf-mupdf btop htop nvtop fd ripgrep tree gparted 
