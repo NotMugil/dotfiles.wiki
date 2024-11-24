@@ -35,5 +35,5 @@ pacman -S noto-fonts-cjk noto-fonts-emoji ttf-jetbrains-mono-nerd ttf-nerd-fonts
 pacman -S nwg-look pavucontrol evince qbittorrent timeshift visual-studio-code-bin 
 
 # TUI 
-pacman -S nmtui ranger neofetch zathura zathura-cb zathura-pdf-mupdf btop htop nvtop fd ripgrep tree gparted 
+pacman -S ranger neofetch zathura zathura-cb zathura-pdf-mupdf btop htop nvtop fd ripgrep tree gparted 
 ```
